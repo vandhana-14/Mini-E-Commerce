@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Myntra Clone</title>
+  <link rel="stylesheet" href="{% static 'styles/style.css' %}"> <!-- Linking external CSS -->
+</head>
+<body>
+
+  <header>
+    <div class="logo">Myntra</div>
+    <nav>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">Kids</a>
+      <a href="#">Home & Living</a>
+      <a href="#">Beauty</a>
+    </nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search for products, brands and more">
+    </div>
+  </header>
+
+  <section class="products">
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Product+1" alt="Product 1">
+      <h4>Men's T-Shirt</h4>
+      <p>₹499</p>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Product+2" alt="Product 2">
+      <h4>Women's Dress</h4>
+      <p>₹999</p>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Product+3" alt="Product 3">
+      <h4>Kids Shoes</h4>
+      <p>₹799</p>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Product+4" alt="Product 4">
+      <h4>Home Decor</h4>
+      <p>₹1299</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Myntra Clone. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
